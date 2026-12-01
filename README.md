@@ -1,16 +1,17 @@
-# Full QA Cycle — Urban Scooter
+<div align="center">
 
-[![Web](https://img.shields.io/badge/Web-Manual%20Testing-2E5FA3?style=flat-square)](.)
-[![Mobile](https://img.shields.io/badge/Mobile-Android-43B02A?style=flat-square&logo=android)](.)
-[![API](https://img.shields.io/badge/API-Postman-FF6C37?style=flat-square&logo=postman)](.)
-[![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=flat-square&logo=postgresql)](.)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](.)
+<img src=".github/readme/header.svg" width="100%" alt="Full QA Cycle — Urban Scooter"/>
+
+[![Web](https://img.shields.io/badge/Web-Manual%20Testing-2E5FA3?style=flat-square&labelColor=000000)](.) [![Mobile](https://img.shields.io/badge/Mobile-Android-43B02A?style=flat-square&logo=android&logoColor=43B02A&labelColor=000000)](.) [![API](https://img.shields.io/badge/API-Postman-FF6C37?style=flat-square&logo=postman&logoColor=FF6C37&labelColor=000000)](.) [![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=336791&labelColor=000000)](.) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](.)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | End-to-end manual QA: web, mobile, API and database · QA manual completo: web, móvil, API y base de datos |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp, final project · proyecto final |
@@ -19,9 +20,9 @@
 | **Result · Resultado** | Test cases, checklists and bug reports for every layer · Casos, checklists y reportes de bugs en cada capa |
 | **Skills · Habilidades** | Requirements analysis, equivalence partitioning, BVA, API testing, SQL data checks · Análisis de requisitos, clases de equivalencia, valores límite, pruebas de API, validación con SQL |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -111,9 +112,9 @@ All defects documented in `bug-reports/` organized by layer (web, mobile, API) w
 └── bug-reports/        # Defect documentation by layer
 ```
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -203,7 +204,9 @@ Todos los defectos documentados en `bug-reports/` organizados por capa (web, mob
 └── bug-reports/        # Defectos por capa
 ```
 
-## 📂 Deliverables · Entregables
+<a id="-deliverables--entregables"></a>
+<img src=".github/readme/s04.svg" width="100%" alt="Deliverables · Entregables"/>
+
 
 | File · Archivo | What it contains · Qué contiene |
 |---|---|
@@ -212,3 +215,16 @@ Todos los defectos documentados en `bug-reports/` organizados por capa (web, mob
 | [`test-artifacts/mobile-tests/mobile_test.xlsx`](test-artifacts/mobile-tests/mobile_test.xlsx) | Mobile test cases · Casos de prueba móviles |
 | [`test-artifacts/api-testing/API_test.xlsx`](test-artifacts/api-testing/API_test.xlsx) | API test cases · Casos de prueba de API |
 | [`bug-reports/`](bug-reports/) | Bug reports by layer · Reportes de bugs por capa |
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
