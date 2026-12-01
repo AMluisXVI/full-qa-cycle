@@ -8,6 +8,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | End-to-end manual QA: web, mobile, API and database · QA manual completo: web, móvil, API y base de datos |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp, final project · proyecto final |
+| **Tools · Herramientas** | Chrome, Android Studio (AVD), Postman, PostgreSQL, Excel |
+| **Scope · Alcance** | 4 layers of the Urban Scooter product · 4 capas del producto Urban Scooter |
+| **Result · Resultado** | Test cases, checklists and bug reports for every layer · Casos, checklists y reportes de bugs en cada capa |
+| **Skills · Habilidades** | Requirements analysis, equivalence partitioning, BVA, API testing, SQL data checks · Análisis de requisitos, clases de equivalencia, valores límite, pruebas de API, validación con SQL |
+
 ---
 
 ## 🇺🇸 English
@@ -110,7 +121,7 @@ All defects documented in `bug-reports/` organized by layer (web, mobile, API) w
 
 El formulario web podía aceptar una fecha inválida. La app móvil podía fallar en un tamaño de pantalla diferente. La API podía devolver 200 cuando debería devolver 400. La base de datos podía tener registros huérfanos después de una cancelación. Probar una sola capa da falsa confianza.
 
-El problema: **cómo validás que un sistema multiplataforma realmente funciona end-to-end.**
+El problema: **cómo validar que un sistema multiplataforma realmente funciona end-to-end.**
 
 ### Por Qué Importa
 
@@ -143,7 +154,7 @@ Probé **4 capas** de Urban Scooter:
 - Sin cross-browser — el alcance fue validación funcional entre capas, no entornos
 - Sin pruebas de rendimiento — funcional + integridad de datos fueron las prioridades
 
-> 4 capas, 3 tipos de aplicación, 1 base de datos. El alcance es amplio por diseño — el punto es demostrar que podés trabajar en todo el stack, no solo en un área.
+> 4 capas, 3 tipos de aplicación, 1 base de datos. El alcance es amplio por diseño — el punto es demostrar que se puede trabajar en todo el stack, no solo en un área.
 
 ### Stack — Elegido por Necesidad
 
@@ -191,3 +202,13 @@ Todos los defectos documentados en `bug-reports/` organizados por capa (web, mob
 │   └── test-cases/         # Casos web y checklists
 └── bug-reports/        # Defectos por capa
 ```
+
+## 📂 Deliverables · Entregables
+
+| File · Archivo | What it contains · Qué contiene |
+|---|---|
+| [`docs/`](docs/) | Requirements for web, mobile and backend · Requisitos de web, móvil y backend |
+| [`test-artifacts/test-cases/`](test-artifacts/test-cases/) | Web test cases and checklists (.xlsx and .csv) · Casos y checklists web (.xlsx y .csv) |
+| [`test-artifacts/mobile-tests/mobile_test.xlsx`](test-artifacts/mobile-tests/mobile_test.xlsx) | Mobile test cases · Casos de prueba móviles |
+| [`test-artifacts/api-testing/API_test.xlsx`](test-artifacts/api-testing/API_test.xlsx) | API test cases · Casos de prueba de API |
+| [`bug-reports/`](bug-reports/) | Bug reports by layer · Reportes de bugs por capa |
